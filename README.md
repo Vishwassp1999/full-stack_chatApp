@@ -227,5 +227,8 @@ This project is evolving, and here are a few exciting things on the horizon:
 
 
 This project is licensed under the MIT License. See the LICENSE file for more details.
+<<<<<<< HEAD
 Change from main  branch
+Change from feature-conflict branch
+>>>>>>> feature-conflict
 
